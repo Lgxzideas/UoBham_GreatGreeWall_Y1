@@ -10,6 +10,9 @@ migration procedure. The migrated workflow validated successfully under
 Cylc 8, but runtime testing revealed obsolete ARCHER2 software-environment
 settings inherited from the Cylc 7 workflow.
 
+The basic Cylc update process should follow the NCAS tutorial:
+https://cms.ncas.ac.uk/cylc8/upgrading-workflows/
+
 This demonstrates an important distinction:
 
 > Successful Cylc 8 validation confirms that the workflow definition is
