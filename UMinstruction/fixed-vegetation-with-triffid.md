@@ -14,6 +14,7 @@ plant functional types during the simulation.
 At the same time, the existing UKESM1.1 soil-carbon configuration should be
 retained wherever possible so that the control and Great Green Wall
 experiments differ primarily in their prescribed vegetation fractions.
+
 (l_triffid and l_veg_compete configuration: https://metoffice.github.io/jules/vn8.0/namelists/jules_soil_biogeochem.nml.html and https://metoffice.github.io/jules/vn8.0/namelists/jules_vegetation.nml.html)
 
 ## Initial interpretation
